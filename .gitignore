@@ -1,0 +1,19 @@
+# General
+.DS_Store
+.env
+
+# Backend (Python/FastAPI)
+backend/venv/
+backend/env/
+backend/__pycache__/
+*.pyc
+ml_training/__pycache__/
+
+# Frontend (React/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+
+# Build outputs
+dist/
+build/

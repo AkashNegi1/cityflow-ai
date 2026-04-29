@@ -1,0 +1,9 @@
+{
+  "lookback": 24,
+  "horizon": 1,
+  "epochs": 5,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "hidden_size": 32,
+  "dropout": 0.2
+}
